@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serap'ın Mutfağı - İletişim</title>
+    <link rel="icon" type="image/png" href="../img/serapin-mutfagi-logo.png">
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="logo"> 
+                <a href="../index.html">
+                    <img src="../img/serapin-mutfagi-logo.png" alt="Serap'ın Mutfağı Logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="urunler.html">Ürünler</a></li>
+                <li><a href="urun-detay.html">Ürün Detayı</a></li>
+                <li><a href="sepet.html">Sepetim</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="contact-container">
+                <h2>Bizimle İletişime Geçin</h2>
+                <p class="contact-text">Sorularınız ve önerileriniz için aşağıdaki formu doldurabilirsiniz.</p>
+
+                <form class="contact-form" id="iletisim-formu" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Adınız Soyadınız:</label>
+                        <input type="text" id="name" name="name" placeholder="Lütfen adınızı giriniz" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-Posta Adresiniz:</label>
+                        <input type="email" id="email" name="email" placeholder="Lütfen e-posta adresinizi giriniz" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mesajınız:</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Gönder</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 Serap'ın Mutfağı. Tüm Hakları Saklıdır.</p>
+            <p>Adres: Uzay sk. Kartal/İstanbul</p>
+        </div>
+    </footer>
+
+    <script src="../scripts/myscript.js"></script>
+</body>
+</html>

@@ -1,0 +1,606 @@
+/* 1. GENEL AYARLAR VE RENK PALETİ */
+html {
+    overflow-y: scroll; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4edd9; 
+    color: #3a3d38;            
+    line-height: 1.6;
+}
+
+/* 2. MENÜ (NAVBAR) TASARIMI */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f4edd9;
+    padding: 0 5%; 
+    border-bottom: 2px solid #6b7a54;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 100px; 
+    width: auto;
+    object-fit: contain;
+    display: block; 
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #3a3d38; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #6b7a54; 
+}
+
+/* 3. HERO (KARŞILAMA) ALANI */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 350px;
+    text-align: center;
+    background-color: #eae3cf; 
+    padding: 0 20px;
+    border-bottom: 1px solid #6b7a54;
+}
+
+.hero h1 {
+    color: #8c583e; 
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #8c583e; 
+    color: #f4edd9;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: #6b7a54;
+}
+
+/* 4. KATEGORİLER ALANI (ANA SAYFA) */
+.categories-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.categories-section h2 {
+    color: #6b7a54; 
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+.categories-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+    flex-wrap: wrap;
+}
+
+.category-card-link {
+    text-decoration: none;
+    color: inherit;
+    width: 22%; 
+    min-width: 220px;
+    display: flex;
+}
+
+.category-card {
+    border: 2px solid #6b7a54; 
+    border-radius: 6px;
+    padding: 30px 15px;
+    background-color: #f4edd9;
+    text-align: center;
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;       
+    min-height: 320px;    
+    box-sizing: border-box;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card h3 {
+    color: #8c583e; 
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.category-card p {
+    font-size: 0.9rem;
+    color: #5a5d56;
+    line-height: 1.4;
+}
+
+.category-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 8px 8px 0 0;
+}
+
+/* 5. ÜRÜNLER (LİSTELEME) SAYFASI */
+.products-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.products-section h2 {
+    color: #6b7a54;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.category-group {
+    margin-bottom: 60px;
+    text-align: left;
+    display: block;
+    clear: both;
+}
+
+.category-title {
+    color: #6b7a54;
+    font-size: 1.5rem;
+    border-bottom: 2px solid #6b7a54;
+    padding-bottom: 8px;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.products-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.product-card {
+    background-color: #f4edd9;
+    border: 2px solid #6b7a54;
+    border-radius: 6px;
+    width: 23%;
+    min-width: 240px;
+    padding: 20px;
+    transition: transform 0.2s ease;
+    min-height: 280px; 
+    display: flex;
+    flex-direction: column;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    flex-grow: 1; 
+    height: 100%;
+}
+
+.product-info h4 {
+    color: #3a3d38;
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #8c583e; 
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.detail-btn {
+    background-color: #6b7a54;
+    color: #f4edd9;
+    text-decoration: none;
+    padding: 8px 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 4px;
+    width: 100%;
+    text-align: center;
+    transition: background-color 0.2s ease;
+    display: block;
+}
+
+.detail-btn:hover {
+    background-color: #8c583e; 
+}
+
+.product-img-box img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* 6. ÜRÜN DETAY SAYFASI */
+.product-detail-section {
+    padding: 60px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-detail-container {
+    max-width: 650px;
+    width: 100%;
+    background-color: #faf6eb; 
+    border: 2px solid #6b7a54;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: center;
+}
+
+.detail-header h2 {
+    color: #6b7a54;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 1.05rem;
+    color: #666;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.detail-body {
+    text-align: left;
+}
+
+.info-group {
+    margin-bottom: 25px;
+    border-bottom: 1px dashed #6b7a54;
+    padding-bottom: 15px;
+}
+
+.info-group h3 {
+    color: #8c583e; 
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.info-group p {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.price-group {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.detail-price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #8c583e; 
+    border: 1px solid #8c583e;
+    padding: 8px 20px;
+    display: inline-block;
+    border-radius: 4px;
+    background-color: #f4edd9;
+}
+
+.add-to-cart-btn {
+    background-color: #8c583e; 
+    color: #f4edd9;
+    border: none;
+    padding: 14px 40px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #6b7a54;
+}
+
+/* 7. İLETİŞİM SAYFASI */
+.contact-section {
+    padding: 40px 5%;
+}
+
+.contact-container {
+    max-width: 500px;
+    margin: 0 auto;
+    border: 2px solid #6b7a54;
+    padding: 40px 30px; 
+    border-radius: 8px;
+    background-color: #faf6eb;
+}
+
+.contact-container h2 {
+    color: #6b7a54;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contact-text {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #6b7a54;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #fdfcf9;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #6b7a54;
+}
+
+.submit-btn {
+    background-color: #8c583e; 
+    color: #f4edd9;
+    width: 100%; 
+    padding: 14px;
+    border: none;
+    border-radius: 4px; 
+    font-weight: bold; 
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #6b7a54;
+}
+
+/* 8. ALT BİLGİ (FOOTER) */
+footer {
+    background-color: #6b7a54; 
+    color: #f4edd9;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 100px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* 9. SEPET SAYFASI TASARIMI */
+.cart-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.cart-section h2 {
+    color: #6b7a54;
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.cart-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.cart-table {
+    width: 100%;
+    flex: 2;
+    border-collapse: collapse;
+    background-color: #faf6eb;
+    border: 2px solid #6b7a54;
+    border-radius: 6px;
+}
+
+.cart-table th, .cart-table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #6b7a54;
+}
+
+.cart-table th {
+    background-color: #6b7a54;
+    color: #f4edd9;
+    font-weight: bold;
+}
+
+.cart-table td {
+    color: #3a3d38;
+}
+
+.item-quantity {
+    width: 60px;
+    padding: 6px;
+    border: 1px solid #6b7a54;
+    border-radius: 4px;
+    background-color: #f4edd9;
+    text-align: center;
+    font-weight: bold;
+}
+
+.remove-btn {
+    background-color: #8c583e;
+    color: #f4edd9;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.remove-btn:hover {
+    background-color: #3a3d38;
+}
+
+.cart-summary {
+    flex: 1;
+    background-color: #faf6eb;
+    border: 2px solid #6b7a54;
+    border-radius: 6px;
+    padding: 25px;
+    text-align: left;
+}
+
+.cart-summary h3 {
+    color: #6b7a54;
+    border-bottom: 2px solid #6b7a54;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+}
+
+.summary-row strong {
+    color: #8c583e;
+}
+
+#checkout-btn {
+    width: 100%;
+    background-color: #8c583e;
+    color: #f4edd9;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#checkout-btn:hover {
+    background-color: #6b7a54;
+}
+
+/* 10. RESPONSIVE (MOBİL UYUMLULUK) AYARLARI */
+@media (max-width: 968px) {
+    .product-card {
+        width: 48%;
+    }
+    .cart-container {
+        flex-direction: column;
+    }
+    .cart-table, .cart-summary {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+    .nav-links {
+        gap: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .category-card-link {
+        width: 100%;
+        max-width: 100%;
+    }
+    .product-card {
+        width: 100%;
+    }
+    .cart-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+/* GÖRSEL ALTYAPISI İÇİN EKLEMELER */
+.category-img-placeholder {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.product-img-box {
+    font-size: 2.5rem;
+    background-color: #eae3cf;
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px dashed #6b7a54;
+}
+
+.detail-main-img {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
